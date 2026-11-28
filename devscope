@@ -1,0 +1,20 @@
+# DevScope
+
+A developer analytics and project control center for tracking GitHub activity, repository health, language distribution, and coding consistency.
+
+## Overview
+Keeping track of active repositories, commit rhythm, and technical focus can get messy as projects grow. `DevScope` provides a structured view of developer output and project momentum:
+- Analyze repository counts, commit frequency, and activity streaks
+- Inspect programming language breakdown and project focus areas
+- Highlight stale repositories, documentation gaps, and recent milestones
+
+## Planned Modules
+- `github_stats.py`: Fetches and summarizes public repository and activity metrics
+- `language_analyzer.py`: Computes language distribution and project balance across repositories
+- `health_report.py`: Generates a clean status summary for active and neglected projects
+
+## Engineering Mindset
+Good engineering is not just writing code—it is measuring consistency, spotting blind spots early, and keeping momentum visible. `DevScope` turns raw development activity into clear, actionable insight.
+
+## Status
+Initial repository and architecture setup in progress.
